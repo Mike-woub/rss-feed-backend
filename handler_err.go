@@ -3,5 +3,5 @@ package main
 import "net/http"
 
 func handleErr(w http.ResponseWriter, r *http.Request) {
-	responWithError(w, 400, "something went wrong")
+	respondWithError(w, 400, "something went wrong")
 }
